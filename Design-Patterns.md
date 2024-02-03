@@ -9,5 +9,6 @@
 ## What is MVC Architecture? 
  MVC consists of three kinds of objects. The Model is the application object, the View is its screen presentation, and the Controller defines the way the user interface reacts to user input.
 ## What are all the criteria's used to classify design patterns?
-1. We classify design patterns by two criteria. The first criterion, called purpose, reflects what a pattern does.
+We classify design patterns by two criteria.
+1. The first criterion, called purpose, reflects what a pattern does.
 1. The second criterion, called scope, specifies whether the pattern applies primarily to classes or to objects. 
