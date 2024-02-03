@@ -12,3 +12,8 @@
 We classify design patterns by two criteria.
 1. The first criterion, called purpose, reflects what a pattern does.
 1. The second criterion, called scope, specifies whether the pattern applies primarily to classes or to objects. 
+## Name three classification of design patterns based on purpose of the design pattern? 
+Patterns can have either creational, structural, or behavioral purpose. 
+1. Creational patterns concern the process of object creation. 
+1. Structural patterns deal with the composition of classes or objects.
+1. Behavioral patterns characterize the ways in which classes or objects interact and distribute responsibility.
